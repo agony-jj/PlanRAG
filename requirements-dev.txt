@@ -1,0 +1,4 @@
+-r requirements.txt
+
+# Parser source-location, schema and retrieval behavior tests
+pytest>=8,<10

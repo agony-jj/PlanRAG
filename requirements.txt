@@ -1,0 +1,40 @@
+# Teaching-resource RAG prototype; Python 3.11.
+# Supports PPTX, DOCX, PDF and images; model inference uses remote APIs.
+# Version ranges are initial constraints, not an installation-tested lock file.
+
+# Shared output schemas and validation
+pydantic>=2.10,<3
+pydantic-settings>=2.7,<3
+
+# PPTX native objects and DOCX document structure
+python-pptx>=1.0.2,<2
+python-docx>=1.2.0,<2
+
+# Direct OOXML access: relationships, lists, comments and tracked changes
+lxml>=5.3,<7
+
+# PDF text spans, coordinates, images, table candidates and page rendering
+PyMuPDF>=1.24,<2
+
+# Image loading, cropping and coordinate conversion
+Pillow>=11,<13
+# Candidate cosine reranking, MMR and float32 vector serialization
+numpy>=1.26,<3
+
+# OpenAI-compatible DeepSeek/embedding calls; native OCR HTTP requests
+openai>=1.60,<3
+httpx>=0.28,<1
+
+# Documents, long-unit splitting and ingestion/query workflow orchestration
+langchain-core>=1,<2
+langchain-text-splitters>=1,<2
+langgraph>=1,<2
+
+# Consistent Chinese tokenization and first-stage sparse retrieval
+jieba>=0.42.1,<1
+rank-bm25>=0.2.2,<1
+
+# External programs (not pip packages):
+# - LibreOffice: PPTX -> PDF rendering, then PyMuPDF -> page images.
+# SQLite uses standard-library sqlite3; no vector database is required.
+# Local torch/transformers/OCR/ASR and video dependencies are out of scope.

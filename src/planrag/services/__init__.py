@@ -1,0 +1,1 @@
+"""Injectable external service contracts."""

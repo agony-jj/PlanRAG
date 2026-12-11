@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+.env
+.env.*
+data/
+build/
+dist/
+
+# Local development and acceptance records
+/.vscode/
+/docs/
+/reports/
+/scripts/
+/顶层设计文档.md
+/模型与依赖选型说明.md
+
+# Local teaching materials used during acceptance
+/教学资料.docx
+/教学资料.pdf
+/教学资料.png
+/教学资料.pptx
